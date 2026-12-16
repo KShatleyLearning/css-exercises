@@ -1,1 +1,26 @@
 /* Add CSS Styling */
+
+.avatar {
+  width: 200px;
+}
+
+.proportioned {
+  height: auto;
+}
+
+.distorted {
+  height: 400px;
+}
+
+/* Other option:
+.avatar.proportioned{
+width: 300px;}
+
+.avatar.distorted{
+height: 400px;
+width: 200px;}
+
+no need to set the height to auto
+because it already does that...automatically.
+
+*/

@@ -1,1 +1,41 @@
 /* Add CSS Styling */
+
+.container .text {
+  color: red;
+  background-color: yellow;
+  text-align: center;
+  font-size: 20px;
+}
+
+.text{
+color:green;}
+
+
+
+/* The solution from the TOP 
+.container .text {
+  background-color: yellow;
+  color: #E00000;
+  font-size: 20px;
+  text-align: center;
+}
+
+/* Below are some other possible descendant combinators:
+
+div p
+div .text
+.container p
+
+*/ */
+/* Using their solution does make the line breaks happen
+even though there isn't a break. Perhaps it is background styling
+for the page. Maybe it's a better solution?
+This might be the solution to some of my issues. The 
+html has container class with a text class inside it which get 
+styled like the container. 
+But the text class outside the container does not, even though
+it's under the container, the container closes and those paragraphs
+are outside. Being inside of the div container blocks the 
+styling of the text inside to apply, but outside of the 
+container div, the text stuff applies. Like the green
+font above.*/
